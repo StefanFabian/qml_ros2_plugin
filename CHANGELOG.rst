@@ -2,6 +2,16 @@
 Changelog for package qml_ros2_plugin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Abort open action goals on destroy.
+* Added action and service server. (`#19 <https://github.com/StefanFabian/qml_ros2_plugin/issues/19>`_)
+* Reset message when subscription topic changes.
+* YAML string conversion fix.
+* Added topic to logging when failed to create publisher or subscription.
+* Small documentation fixes. (`#15 <https://github.com/StefanFabian/qml_ros2_plugin/issues/15>`_)
+* Contributors: Stefan Fabian
+
 3.26.31 (2026-03-10)
 --------------------
 * Interface changes for kilted.
