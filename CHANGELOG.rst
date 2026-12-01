@@ -2,8 +2,8 @@
 Changelog for package qml_ros2_plugin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+4.26.120 (2026-12-01)
+---------------------
 * Updated image_transport constructor call to support rolling changes.
 * Updated AmentIndex with new API.
 * Abort open action goals on destroy.
