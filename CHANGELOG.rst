@@ -2,8 +2,8 @@
 Changelog for package qml_ros2_plugin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+3.26.120 (2026-12-01)
+---------------------
 * Abort open action goals on destroy.
 * Added action and service server. (`#19 <https://github.com/StefanFabian/qml_ros2_plugin/issues/19>`_)
 * Reset message when subscription topic changes.
